@@ -1,0 +1,8 @@
+# SOCO 2021 (4th SOCO), held with ACSOS (ICAC) 2021
+# source: dblp (conf/acsos) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+Stigmergic, Diegetic Guidance of Swarm Construction | Samuel Truman {Samuel Truman Dblpccixabbb}; Jakob Seitz {Jakob Seitz Dblpdahxeida}; Sebastian von Mammen {Sebastian von Mammen Dblpegxbcge}
+The Computational Complexity of Designing Scalar-Field Sensing Robot Teams and Environments for Distributed Construction (Extended Abstract) | Todd Wareham {Todd Wareham Dblpwxtwareham}; Andrew Vardy {Andrew Vardy Dblpiixgjgh}
+Towards a Holistic, Self-Organised Safety Framework for Construction | Christos Chronopoulos {Christos Chronopoulos Dblpcjhxbefh}; Karsten W. Johansen {Karsten W. Johansen Dblpcjjxaahe}; Jochen Teizer {Jochen Teizer Dblphfxbecf}; Carl Schultz {Carl Schultz Dblpfdxggcg}; Lukas Esterle {Lukas Esterle Dblpbjxbadch}
+What Can Collective Construction Learn from Neural Cellular Automata? | Andrew Vardy {Andrew Vardy Dblpiixgjgh}

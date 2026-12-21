@@ -1,0 +1,8 @@
+# SOCO 2019 (3rd SOCO), held with ACSOS (ICAC) 2019
+# source: dblp (conf/saso) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+Design and Prototyping of a Single Axis, Building Material Integrated, Distributed Robotic Assembly System | Samuel Leder {Samuel Leder Dblpcegxjfhd}; Ramon Elias Weber {Ramon Elias Weber Dblpdcixbehb}; Dylan Wood {Dylan Wood Dblpbffxgfcb}; Oliver Bucklin {Oliver Bucklin Dblpcegxjfhg}; Achim Menges {Achim Menges Dblpaixfdic}
+Self-Organized Construction by Minimal Surprise | Tanja Katharina Kaiser {Tanja Katharina Kaiser Dblpcchxichh}; Heiko Hamann {Heiko Hamann Dblpcgxebee}
+Self-Organized Construction by Population Coding | Michael Niess {Michael Niess Dblpcegxjfcg}; Heiko Hamann {Heiko Hamann Dblpcgxebee}
+Swarm Materialization Through Discrete, Nonsequential Additive Fabrication | David Andréen {David Andréen Dblpcegxjffc}; Ana Goidea {Ana Goidea Dblpcegxjfdg}; Anton Johansson {Anton Johansson Dblpcegxjfdc}; Erik Hildorsson {Erik Hildorsson Dblpcegxjfce}
