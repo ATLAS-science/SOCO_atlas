@@ -1,0 +1,18 @@
+# All SOCO workshops. Each was held together with a bigger conference (host): icac = ACSOS (ICAC) (IEEE International Conference on Autonomic Computing and Self-Organizing Systems (International Conference on Autonomic Computing until 2019)), saso = SASO (IEEE International Conference on Self-Adaptive and Self-Organizing Systems).
+# In the joint atlas of all conferences the galaxy of this workshop lies partly inside each host galaxy,
+# as much as its share of the editions held there.
+#
+# n        entry number here (1, 2, 3...); the workshop's own number is in the comment
+# year     year it took place
+# dates    dates of the workshop
+# place    city and country: the place of the host conference that year
+# web      the record of the proceedings (dblp page or DOI) or the programme page
+# program  the file in data/programs/ with its papers ("" = not found yet)
+# checked  true when the dates were read and the papers are in
+# host     the conference it was held together with that year (none = held on its own)
+# Made by tools/import_items.py from data/sources/editions.tsv.
+
+- {n: 1, year: 2016, dates: "September 12-16, 2016", place: "Augsburg, Germany", web: "https://ieeexplore.ieee.org/xpl/conhome/7784661/proceeding", program: "soco2016.txt", checked: true, host: saso}   # 1st SOCO
+- {n: 2, year: 2018, dates: "September 3-7, 2018", place: "Trento, Italy", web: "https://ieeexplore.ieee.org/xpl/conhome/8598461/proceeding", program: "soco2018.txt", checked: true, host: icac}   # 2nd SOCO
+- {n: 3, year: 2019, dates: "June 16-20, 2019", place: "Umeå, Sweden", web: "https://ieeexplore.ieee.org/xpl/conhome/8785421/proceeding", program: "soco2019.txt", checked: true, host: icac}   # 3rd SOCO
+- {n: 4, year: 2021, dates: "September 27 - October 1, 2021", place: "online (planned in Washington, DC, USA)", web: "https://doi.org/10.1109/ACSOS-C52956.2021", program: "soco2021.txt", checked: true, host: icac}   # 4th SOCO

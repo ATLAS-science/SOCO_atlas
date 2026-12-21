@@ -1,0 +1,7 @@
+# SOCO 2018 (2nd SOCO), held with ACSOS (ICAC) 2018
+# source: https://ieeexplore.ieee.org/xpl/conhome/8598461/proceeding; dblp (conf/saso) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+An Agent-Based Model to Simulate the Formation and Dynamics of Self-Assembled Structures in Army Ants | Matthew J. Lutz {Matthew J. Lutz Dblpbffxccjh}; Scott Powell {Scott Powell Dblpchxjjae}; Iain D. Couzin {Iain D. Couzin Dblpiixibdi}
+Orbital Construction: Swarms of Simple Robots Building Enclosures | Andrew Vardy {Andrew Vardy Dblpiixgjgh}
+Robots Building Bridges, Not Walls | Yiwen Hua {Yiwen Hua Dblpcdcxjfjf}; Yawen Deng {Yawen Deng Dblpcajxgdgb}; Kirstin Petersen {Kirstin Petersen Dblpbfxbagcf}

@@ -1,0 +1,10 @@
+# SOCO 2016 (1st SOCO), held with SASO 2016
+# source: dblp (conf/saso) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+Self-Organised Embellishment of 3D Printed Scaffolds for the Production of Co-occupied Architectural Boundaries | Asya Ilgün {Asya Ilgün Dblpbjjxdjcj}; Phil Ayres {Phil Ayres Dblpjfxbajab}
+Modeling Disassembly: Incorporating Divertability into the Construction and Demolition of Buildings | Joshua M. Taron {Joshua M. Taron Dblpbjjxdifj}
+Self-Organized Linear and Helicoidal Ramps in Insect Nests | Lijie Guo {Lijie Guo Dblpbbixgeji}; Guy Theraulaz {Guy Theraulaz Dblpegxghij}; Christian Jost {Christian Jost Dblpjdxecjh}; Andrea Perna {Andrea Perna Dblpebxdde}
+Self-Organized Construction with Continuous Building Material: Higher Flexibility Based on Braided Structures | Mary Katherine Heinrich {Mary Katherine Heinrich Dblpbjbxdche}; Mostafa Wahby {Mostafa Wahby Dblpbgaxbhda}; Mohammad Divband Soorati {Mohammad Divband Soorati Dblpbedxaeaa}; Daniel Nicolas Hofstadler {Daniel Nicolas Hofstadler Dblpbiaxdefc}; Payam Zahadat {Payam Zahadat Dblphaxiffg}; Phil Ayres {Phil Ayres Dblpjfxbajab}; Kasper Støy {Kasper Støy Dblpbgxgfhh}; Heiko Hamann {Heiko Hamann Dblpcgxebee}
+Self-Organised Construction with Revit | Sarah Edenhofer {Sarah Edenhofer Dblpbcgxbaad}; Simon Rädler {Simon Rädler Dblpcgexfefc}; Manuel Hoß {Manuel Hoß Dblpbjjxdjbc}; Sebastian von Mammen {Sebastian von Mammen Dblpegxbcge}
+Robotics for Self-Organised Construction | Victor Gerling {Victor Gerling Dblpbjjxdjib}; Sebastian von Mammen {Sebastian von Mammen Dblpegxbcge}

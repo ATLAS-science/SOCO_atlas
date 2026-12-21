@@ -1,0 +1,18 @@
+edition,year,kind,title,people,session,programme
+1,2016,paper,Self-Organised Embellishment of 3D Printed Scaffolds for the Production of Co-occupied Architectural Boundaries,Asya Ilgün; Phil Ayres,,soco2016.txt
+1,2016,paper,Modeling Disassembly: Incorporating Divertability into the Construction and Demolition of Buildings,Joshua M. Taron,,soco2016.txt
+1,2016,paper,Self-Organized Linear and Helicoidal Ramps in Insect Nests,Lijie Guo; Guy Theraulaz; Christian Jost; Andrea Perna,,soco2016.txt
+1,2016,paper,Self-Organized Construction with Continuous Building Material: Higher Flexibility Based on Braided Structures,Mary Katherine Heinrich; Mostafa Wahby; Mohammad Divband Soorati; Daniel Nicolas Hofstadler; Payam Zahadat; Phil Ayres; Kasper Støy; Heiko Hamann,,soco2016.txt
+1,2016,paper,Self-Organised Construction with Revit,Sarah Edenhofer; Simon Rädler; Manuel Hoß; Sebastian von Mammen,,soco2016.txt
+1,2016,paper,Robotics for Self-Organised Construction,Victor Gerling; Sebastian von Mammen,,soco2016.txt
+2,2018,paper,An Agent-Based Model to Simulate the Formation and Dynamics of Self-Assembled Structures in Army Ants,Matthew J. Lutz; Scott Powell; Iain D. Couzin,,soco2018.txt
+2,2018,paper,Orbital Construction: Swarms of Simple Robots Building Enclosures,Andrew Vardy,,soco2018.txt
+2,2018,paper,"Robots Building Bridges, Not Walls",Yiwen Hua; Yawen Deng; Kirstin Petersen,,soco2018.txt
+3,2019,paper,"Design and Prototyping of a Single Axis, Building Material Integrated, Distributed Robotic Assembly System",Samuel Leder; Ramon Elias Weber; Dylan Wood; Oliver Bucklin; Achim Menges,,soco2019.txt
+3,2019,paper,Self-Organized Construction by Minimal Surprise,Tanja Katharina Kaiser; Heiko Hamann,,soco2019.txt
+3,2019,paper,Self-Organized Construction by Population Coding,Michael Niess; Heiko Hamann,,soco2019.txt
+3,2019,paper,"Swarm Materialization Through Discrete, Nonsequential Additive Fabrication",David Andréen; Ana Goidea; Anton Johansson; Erik Hildorsson,,soco2019.txt
+4,2021,paper,"Stigmergic, Diegetic Guidance of Swarm Construction",Samuel Truman; Jakob Seitz; Sebastian von Mammen,,soco2021.txt
+4,2021,paper,The Computational Complexity of Designing Scalar-Field Sensing Robot Teams and Environments for Distributed Construction (Extended Abstract),Todd Wareham; Andrew Vardy,,soco2021.txt
+4,2021,paper,"Towards a Holistic, Self-Organised Safety Framework for Construction",Christos Chronopoulos; Karsten W. Johansen; Jochen Teizer; Carl Schultz; Lukas Esterle,,soco2021.txt
+4,2021,paper,What Can Collective Construction Learn from Neural Cellular Automata?,Andrew Vardy,,soco2021.txt

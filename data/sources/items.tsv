@@ -1,0 +1,19 @@
+# One row per programme item of SOCO. Read by tools/import_items.py. edition: the year.
+edition	kind	title	people	source
+2016	paper	Self-Organised Embellishment of 3D Printed Scaffolds for the Production of Co-occupied Architectural Boundaries	Asya Ilgün#199/3929;Phil Ayres#95/10901	dblp:conf/saso/IlgunA16
+2016	paper	Modeling Disassembly: Incorporating Divertability into the Construction and Demolition of Buildings	Joshua M. Taron#199/3859	dblp:conf/saso/Taron16
+2016	paper	Self-Organized Linear and Helicoidal Ramps in Insect Nests	Lijie Guo#118/6498;Guy Theraulaz#46/6789;Christian Jost#93/4297;Andrea Perna#41/334	dblp:conf/saso/GuoTJP16
+2016	paper	Self-Organized Construction with Continuous Building Material: Higher Flexibility Based on Braided Structures	Mary Katherine Heinrich#191/3274;Mostafa Wahby#160/1730;Mohammad Divband Soorati#143/0400;Daniel Nicolas Hofstadler#180/3452;Payam Zahadat#70/8556;Phil Ayres#95/10901;Kasper Støy#16/6577;Heiko Hamann#26/4144	dblp:conf/saso/HeinrichWSHZASH16
+2016	paper	Self-Organised Construction with Revit	Sarah Edenhofer#126/1003;Simon Rädler#264/5452;Manuel Hoß#199/3912;Sebastian von Mammen#46/1264	dblp:conf/saso/EdenhoferRHM16
+2016	paper	Robotics for Self-Organised Construction	Victor Gerling#199/3981;Sebastian von Mammen#46/1264	dblp:conf/saso/GerlingM16
+2018	paper	An Agent-Based Model to Simulate the Formation and Dynamics of Self-Assembled Structures in Army Ants	Matthew J. Lutz#155/2297;Scott Powell#27/9904;Iain D. Couzin#88/8138	https://ieeexplore.ieee.org/xpl/conhome/8598461/proceeding
+2018	paper	Orbital Construction: Swarms of Simple Robots Building Enclosures	Andrew Vardy#88/6967	dblp:conf/saso/Vardy18
+2018	paper	Robots Building Bridges, Not Walls	Yiwen Hua#232/9595;Yawen Deng#209/6361;Kirstin Petersen#15/10625	dblp:conf/saso/HuaDP18
+2019	paper	Design and Prototyping of a Single Axis, Building Material Integrated, Distributed Robotic Assembly System	Samuel Leder#246/9573;Ramon Elias Weber#328/1471;Dylan Wood#155/6521;Oliver Bucklin#246/9576;Achim Menges#08/5382	dblp:conf/saso/LederWWBM19
+2019	paper	Self-Organized Construction by Minimal Surprise	Tanja Katharina Kaiser#227/8277;Heiko Hamann#26/4144	dblp:conf/saso/KaiserH19
+2019	paper	Self-Organized Construction by Population Coding	Michael Niess#246/9526;Heiko Hamann#26/4144	dblp:conf/saso/NiessH19
+2019	paper	Swarm Materialization Through Discrete, Nonsequential Additive Fabrication	David Andréen#246/9552;Ana Goidea#246/9536;Anton Johansson#246/9532;Erik Hildorsson#246/9524	dblp:conf/saso/AndreenGJH19
+2021	paper	Stigmergic, Diegetic Guidance of Swarm Construction	Samuel Truman#228/0111;Jakob Seitz#307/4830;Sebastian von Mammen#46/1264	dblp:conf/acsos/TrumanSM21
+2021	paper	The Computational Complexity of Designing Scalar-Field Sensing Robot Teams and Environments for Distributed Construction (Extended Abstract)	Todd Wareham#w/TWareham;Andrew Vardy#88/6967	dblp:conf/acsos/WarehamV21
+2021	paper	Towards a Holistic, Self-Organised Safety Framework for Construction	Christos Chronopoulos#297/1457;Karsten W. Johansen#299/0074;Jochen Teizer#75/1425;Carl Schultz#53/6626;Lukas Esterle#19/10327	dblp:conf/acsos/ChronopoulosJTS21
+2021	paper	What Can Collective Construction Learn from Neural Cellular Automata?	Andrew Vardy#88/6967	dblp:conf/acsos/Vardy21

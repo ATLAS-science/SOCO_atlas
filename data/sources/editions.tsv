@@ -1,0 +1,6 @@
+# One row per edition of SOCO. Read by tools/import_items.py. host: the conference it met with (empty = on its own).
+n	year	own_number	host	dates	place	web
+1	2016	1	saso	September 12-16, 2016	Augsburg, Germany	https://ieeexplore.ieee.org/xpl/conhome/7784661/proceeding
+2	2018	2	icac	September 3-7, 2018	Trento, Italy	https://ieeexplore.ieee.org/xpl/conhome/8598461/proceeding
+3	2019	3	icac	June 16-20, 2019	Umeå, Sweden	https://ieeexplore.ieee.org/xpl/conhome/8785421/proceeding
+4	2021	4	icac	September 27 - October 1, 2021	online (planned in Washington, DC, USA)	https://doi.org/10.1109/ACSOS-C52956.2021
