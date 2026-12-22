@@ -1,6 +1,6 @@
 # SOCO Authors Atlas
 
-**Open the atlas: https://zebozebo702.github.io/SOCO_atlas/**
+**Open the atlas: https://atlas-science.github.io/SOCO_atlas/**
 
 A map of the people of **SOCO, the International Workshop on Self-Organised Construction**: a workshop on building without a central plan: insects, swarms of robots and growing structures.
 
